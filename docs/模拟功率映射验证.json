@@ -1,0 +1,109 @@
+{
+  "device": "Mock BLE (synthetic)",
+  "real_s16_precision": null,
+  "calibration_points": 25,
+  "feedback_eligible": true,
+  "simulated_power_factor_after_calibration": 0.89,
+  "targets": [
+    {
+      "cadence_rpm": 70,
+      "target_w": 120,
+      "reachable": true,
+      "instant_abs_error_mean_w": 10.6,
+      "final_10s_abs_error_mean_w": 1.0,
+      "seconds_until_5_consecutive_samples_within_8w": 10,
+      "commands_per_minute": 6.0,
+      "ftms_resistance_changes": [
+        [
+          1,
+          23
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          9,
+          15
+        ]
+      ]
+    },
+    {
+      "cadence_rpm": 85,
+      "target_w": 145,
+      "reachable": true,
+      "instant_abs_error_mean_w": 6.18,
+      "final_10s_abs_error_mean_w": 6.0,
+      "seconds_until_5_consecutive_samples_within_8w": 1,
+      "commands_per_minute": 1.2,
+      "ftms_resistance_changes": [
+        [
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "cadence_rpm": 100,
+      "target_w": 215,
+      "reachable": true,
+      "instant_abs_error_mean_w": 3.2,
+      "final_10s_abs_error_mean_w": 1.0,
+      "seconds_until_5_consecutive_samples_within_8w": 5,
+      "commands_per_minute": 3.6,
+      "ftms_resistance_changes": [
+        [
+          0,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          4,
+          16
+        ]
+      ]
+    },
+    {
+      "cadence_rpm": 70,
+      "target_w": 600,
+      "reachable": false,
+      "instant_abs_error_mean_w": 405.56,
+      "final_10s_abs_error_mean_w": 399.0,
+      "seconds_until_5_consecutive_samples_within_8w": null,
+      "commands_per_minute": 6.0,
+      "ftms_resistance_changes": [
+        [
+          0,
+          18
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          8,
+          25
+        ]
+      ]
+    }
+  ]
+}

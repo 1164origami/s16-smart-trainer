@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <name>1 分钟功能检查</name>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="10" PowerLow="0.45" PowerHigh="0.65" Resistance="5"/>
+    <SteadyState Duration="12" Power="0.88" Cadence="85" Resistance="10"/>
+    <IntervalsT Repeat="2" OnDuration="6" OffDuration="5" OnPower="0.90" OffPower="0.50"
+                ResistanceOn="12" ResistanceOff="5"/>
+    <Ramp Duration="5" PowerLow="0.55" PowerHigh="0.7" Resistance="7"/>
+    <FreeRide Duration="5"/>
+    <Cooldown Duration="6" PowerLow="0.65" PowerHigh="0.40" Resistance="5"/>
+  </workout>
+</workout_file>

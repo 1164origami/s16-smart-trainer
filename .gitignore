@@ -1,0 +1,28 @@
+# Python & uv virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build & packaging outputs
+build/
+dist/
+*.spec
+*.zip
+
+# Local runtime state, personal calibrations, logs & secrets
+*.log
+*.log.*
+*.ini
+*.sqlite3
+*.pending.jsonl
+*.lnk
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# OS junk
+.DS_Store
+Thumbs.db

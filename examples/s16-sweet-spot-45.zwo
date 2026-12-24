@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Robin · S16 Smart Trainer</author>
+  <name>S16 甜区试骑 · 45 分钟</name>
+  <description>固定档位与踏频对照。18 档作高有氧参考，两次 22 档作主段。按体感训练，心率与车报功率用于骑后分析。</description>
+  <sportType>bike</sportType>
+  <workout>
+    <FreeRide Label="轻松热身" Duration="240" Resistance="12" CadenceLow="70" CadenceHigh="74">
+      <textevent timeoffset="0" message="课程开始。十二档，轻松踩四分钟，踏频七十到七十四。"/>
+    </FreeRide>
+    <FreeRide Label="热身加档" Duration="180" Resistance="15" CadenceLow="76" CadenceHigh="80">
+      <textevent timeoffset="0" message="十五档，三分钟。踏频稳在七十八左右。"/>
+    </FreeRide>
+    <FreeRide Label="有氧对照" Duration="180" Resistance="18" CadenceLow="76" CadenceHigh="80">
+      <textevent timeoffset="0" message="十八档，三分钟。保持七十八转，感受呼吸和腿部用力。"/>
+    </FreeRide>
+    <FreeRide Label="甜区试骑 1" Duration="720" Resistance="22" CadenceLow="76" CadenceHigh="80">
+      <textevent timeoffset="0" message="二十二档，第一组十二分钟。保持七十八转，稳住呼吸，别追心率。"/>
+    </FreeRide>
+    <FreeRide Label="组间轻踩" Duration="240" Resistance="15" CadenceLow="76" CadenceHigh="80">
+      <textevent timeoffset="0" message="十五档，轻踩四分钟，持续转动踏板。"/>
+    </FreeRide>
+    <FreeRide Label="甜区试骑 2" Duration="720" Resistance="22" CadenceLow="76" CadenceHigh="80">
+      <textevent timeoffset="0" message="二十二档，第二组十二分钟。先用同样的七十八转，和第一组对照。"/>
+      <textevent timeoffset="480" message="还有四分钟。如果二十二档依然偏轻，踏频提到八十二左右；否则保持原样。"/>
+    </FreeRide>
+    <FreeRide Label="冷身" Duration="180" Resistance="15" CadenceLow="72" CadenceHigh="76">
+      <textevent timeoffset="0" message="主段完成。十五档，轻踩三分钟。"/>
+    </FreeRide>
+    <FreeRide Label="轻松结束" Duration="240" Resistance="12" CadenceLow="70" CadenceHigh="74">
+      <textevent timeoffset="0" message="十二档，最后四分钟，轻松踩到结束。"/>
+    </FreeRide>
+  </workout>
+</workout_file>

@@ -1,0 +1,31 @@
+[project]
+name = "s16-smart-trainer"
+version = "0.1.19"
+description = "Offline Windows training for the MERACH S16"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "bleak==3.1.0",
+    "defusedxml==0.7.1",
+    "fit-tool==0.9.17",
+    "fitdecode==0.11.0",
+    "pyside6-essentials==6.12.0",
+    "qasync==0.28.0",
+]
+
+[dependency-groups]
+dev = [
+    "garmin-fit-sdk==21.221.0",
+    "pyinstaller==6.22.3",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32'"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]

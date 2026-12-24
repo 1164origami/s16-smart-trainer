@@ -1,0 +1,36 @@
+{
+  "decoder": "garmin-fit-sdk 21.221.0",
+  "fit": "20261116-200000-45877d68.fit",
+  "sha256": "19f965c60166622a20d520da8acb25ec56a053024cdc69b81a5d68b2ab6ad0a7",
+  "crc": "ok",
+  "timestamp_order_and_csv_values": "ok",
+  "gps_fields": 0,
+  "sport": "cycling",
+  "sub_sport": "indoor_cycling",
+  "timer_seconds": 1800.0,
+  "elapsed_seconds": 1815.0,
+  "records": 1800,
+  "sensor_records": {
+    "heart_rate": 1780,
+    "cadence": 1800,
+    "power": 1800,
+    "distance": 1800,
+    "speed": 1800
+  },
+  "lap_timer_seconds": [
+    300.0,
+    300.0,
+    100.0,
+    300.0,
+    100.0,
+    300.0,
+    100.0,
+    300.0
+  ],
+  "timer_events": [
+    "start",
+    "stop",
+    "start",
+    "stop_all"
+  ]
+}

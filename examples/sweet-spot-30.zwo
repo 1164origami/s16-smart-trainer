@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>S16 Smart Trainer</author>
+  <name>30 分钟甜区间歇</name>
+  <description>热身、三组甜区与恢复、冷身。Resistance 为 S16 档位预设，可在软件中编辑。</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.70" Cadence="80" Resistance="5"/>
+    <IntervalsT Repeat="3" OnDuration="300" OffDuration="100" OnPower="0.88" OffPower="0.55"
+                Cadence="90" CadenceResting="80" ResistanceOn="12" ResistanceOff="6"/>
+    <Cooldown Duration="300" PowerLow="0.60" PowerHigh="0.40" Cadence="80" Resistance="5"/>
+  </workout>
+</workout_file>

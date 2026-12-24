@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "id": "20261116-200000-45877d68",
+  "unix_start": 1794830400.0,
+  "local_offset_s": 28800,
+  "workout": {
+    "name": "30 分钟甜区间歇",
+    "stages": [
+      {
+        "name": "热身",
+        "seconds": 300.0,
+        "start_ftp": 0.45,
+        "end_ftp": 0.7,
+        "cadence": [
+          80,
+          80
+        ],
+        "resistance": 5,
+        "cues": []
+      },
+      {
+        "name": "间歇 1/3",
+        "seconds": 300.0,
+        "start_ftp": 0.88,
+        "end_ftp": 0.88,
+        "cadence": [
+          90,
+          90
+        ],
+        "resistance": 12,
+        "cues": []
+      },
+      {
+        "name": "恢复 1/3",
+        "seconds": 100.0,
+        "start_ftp": 0.55,
+        "end_ftp": 0.55,
+        "cadence": [
+          80,
+          80
+        ],
+        "resistance": 6,
+        "cues": []
+      },
+      {
+        "name": "间歇 2/3",
+        "seconds": 300.0,
+        "start_ftp": 0.88,
+        "end_ftp": 0.88,
+        "cadence": [
+          90,
+          90
+        ],
+        "resistance": 12,
+        "cues": []
+      },
+      {
+        "name": "恢复 2/3",
+        "seconds": 100.0,
+        "start_ftp": 0.55,
+        "end_ftp": 0.55,
+        "cadence": [
+          80,
+          80
+        ],
+        "resistance": 6,
+        "cues": []
+      },
+      {
+        "name": "间歇 3/3",
+        "seconds": 300.0,
+        "start_ftp": 0.88,
+        "end_ftp": 0.88,
+        "cadence": [
+          90,
+          90
+        ],
+        "resistance": 12,
+        "cues": []
+      },
+      {
+        "name": "恢复 3/3",
+        "seconds": 100.0,
+        "start_ftp": 0.55,
+        "end_ftp": 0.55,
+        "cadence": [
+          80,
+          80
+        ],
+        "resistance": 6,
+        "cues": []
+      },
+      {
+        "name": "冷身",
+        "seconds": 300.0,
+        "start_ftp": 0.6,
+        "end_ftp": 0.4,
+        "cadence": [
+          80,
+          80
+        ],
+        "resistance": 5,
+        "cues": []
+      }
+    ],
+    "warnings": []
+  },
+  "ftp": 220,
+  "max_heart_rate": 0,
+  "initial_intensity": 100,
+  "initial_control_mode": "resistance",
+  "simulated": true,
+  "started_utc": "2026-11-16T12:00:00.000+00:00",
+  "elapsed_s": 1815,
+  "timer_s": 1800.0,
+  "end_reason": "completed",
+  "power_sources": {
+    "mock_ftms": 1800
+  },
+  "calibration_versions": [],
+  "laps": [
+    {
+      "index": 0,
+      "name": "热身",
+      "start": 0,
+      "end": 300,
+      "timer": 300.0,
+      "reason": "completed"
+    },
+    {
+      "index": 1,
+      "name": "间歇 1/3",
+      "start": 300,
+      "end": 600,
+      "timer": 300.0,
+      "reason": "completed"
+    },
+    {
+      "index": 2,
+      "name": "恢复 1/3",
+      "start": 600,
+      "end": 715,
+      "timer": 100.0,
+      "reason": "completed"
+    },
+    {
+      "index": 3,
+      "name": "间歇 2/3",
+      "start": 715,
+      "end": 1015,
+      "timer": 300.0,
+      "reason": "completed"
+    },
+    {
+      "index": 4,
+      "name": "恢复 2/3",
+      "start": 1015,
+      "end": 1115,
+      "timer": 100.0,
+      "reason": "completed"
+    },
+    {
+      "index": 5,
+      "name": "间歇 3/3",
+      "start": 1115,
+      "end": 1415,
+      "timer": 300.0,
+      "reason": "completed"
+    },
+    {
+      "index": 6,
+      "name": "恢复 3/3",
+      "start": 1415,
+      "end": 1515,
+      "timer": 100.0,
+      "reason": "completed"
+    },
+    {
+      "index": 7,
+      "name": "冷身",
+      "start": 1515,
+      "end": 1815,
+      "timer": 300.0,
+      "reason": "completed"
+    }
+  ],
+  "timer_events": [
+    {
+      "elapsed": 0.0,
+      "kind": "start"
+    },
+    {
+      "elapsed": 610,
+      "kind": "pause"
+    },
+    {
+      "elapsed": 625,
+      "kind": "resume"
+    },
+    {
+      "elapsed": 1815,
+      "kind": "stop"
+    }
+  ],
+  "fit_validation": {
+    "crc": "ok",
+    "decoder": "fitdecode",
+    "messages": {
+      "file_id": 1,
+      "event": 4,
+      "record": 1800,
+      "lap": 8,
+      "session": 1,
+      "activity": 1
+    },
+    "values": {
+      "heart_rate": 1780,
+      "power": 1800,
+      "cadence": 1800,
+      "speed": 1800,
+      "distance": 1800
+    },
+    "first_record_utc": "2026-11-16T12:00:00.000+00:00",
+    "last_record_utc": "2026-11-16T12:30:14.000+00:00"
+  },
+  "analysis": {
+    "heart_rate": {
+      "average": 124.31,
+      "max": 138,
+      "coverage_s": 1780.0
+    },
+    "cadence": {
+      "average": 85.05,
+      "max": 89.0,
+      "coverage_s": 1800.0
+    },
+    "power": {
+      "average": 103.99,
+      "max": 154,
+      "coverage_s": 1800.0
+    },
+    "np_w": 122.42,
+    "if": null,
+    "tss": null,
+    "power_sources": [
+      "mock_ftms"
+    ],
+    "trusted_power": false,
+    "ftp_zone_edges_pct": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150
+    ],
+    "ftp_zone_s": [
+      908.0,
+      892.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_hr_zone_edges_pct": null,
+    "max_hr_zone_s": null,
+    "course_completion_pct": 100,
+    "target_mae_w": 52.67,
+    "target_comparison_s": 1800.0
+  }
+}
